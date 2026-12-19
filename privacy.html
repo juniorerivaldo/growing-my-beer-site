@@ -8,35 +8,124 @@
   body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: #2a2420; background: #faf6ef; }
   h1 { font-size: 1.6em; margin-bottom: .2em; }
   h2 { font-size: 1.15em; margin-top: 1.8em; }
+  ul { padding-left: 1.2em; }
   .muted { color: #7a6e62; }
+  hr { border: 0; border-top: 1px solid #e2d8c8; margin: 3em 0; }
 </style>
 </head>
 <body>
 <h1>Growing My Beer — Privacy Policy</h1>
-<p class="muted">Last updated: November 29, 2026</p>
+<p class="muted">Last updated: December 19, 2026 · <a href="#pt">Versão em português</a></p>
 
-<p>Growing My Beer ("the game") is an offline idle game. This page explains what the game does with your data: in short, <strong>nothing leaves your device</strong>.</p>
+<p>Growing My Beer ("the game") is an idle game that you can play offline. This page explains which data the game uses, where it goes and how you control it. In short: <strong>your progress stays on your device, and usage statistics and ad measurement are only sent from the Android version if you say yes.</strong></p>
 
-<h2>Data we collect</h2>
-<p>None. The game does not collect, store on any server, sell or share any personal or usage data. It has no accounts, no ads, no analytics, no tracking and no in-app purchases.</p>
+<h2>Usage statistics (optional, Android only)</h2>
+<p>The Android version can send usage statistics to <strong>Google Analytics for Firebase</strong>, a service from Google. The first time you open the game it asks you. <strong>Nothing is sent before you answer yes</strong>, and you can turn it off at any time in Options → "Send usage statistics".</p>
+<p>If you agree, the following is collected:</p>
+<ul>
+  <li>Game events: when you finish your first batch of beer (and how many seconds you had played), when a craft levels up, when you reach the free version limit, when you buy the full game, and how long you were away when you come back.</li>
+  <li>Information that Firebase collects automatically: an app-instance ID, the Android advertising ID, sessions and screen views, in-app purchase events, device model, operating system version, language, and approximate location (country/region) derived from a masked IP address.</li>
+</ul>
+<p>We use this only to understand how players progress, for example how long the first batch takes and whether people come back, so we can balance the game. It is <strong>not</strong> linked to your name, email or save, it is <strong>not</strong> used to personalize ads (ad personalization signals are turned off), and it is encrypted in transit (TLS). Google processes it under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, and keeps it for the retention period set in our Google Analytics account (at most 14 months).</p>
+<p>Turning it off stops all future collection. Because the data is not tied to your identity, we cannot look up and delete what was already sent; it expires at the end of the retention period.</p>
+<p>The web, Windows and itch.io versions never send usage statistics.</p>
+
+<h2>Ad measurement with Meta (optional, Android only)</h2>
+<p>We advertise the game on Facebook and Instagram. To know which ads work, the Android version can use the <strong>Meta (Facebook) SDK</strong>. It is asked together with the usage statistics, as a separate choice ("Only the game statistics" leaves it off), and it can be turned off at any time in Options → "Measure ads with Meta (Facebook)". <strong>Before you say yes, the SDK does not connect to Meta and does not read the advertising ID.</strong></p>
+<p>If you agree, Meta receives: that the game was installed and opened, the Android advertising ID, device and app information that the SDK collects with these events (such as device model, operating system version and IP address), and a few game events: finishing the first batch, reaching a craft level, and buying the full game. Meta processes this under the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a> to attribute installs to ads and to measure campaigns. We do not send your name, email, save or the brewery name you typed.</p>
+<p>You can also reset or delete your advertising ID in your Android settings (Settings → Privacy → Ads).</p>
+
+<h2>Google Play purchase (Android)</h2>
+<p>The full game is sold through Google Play. Payment is handled entirely by Google; the game only receives confirmation that the purchase is valid. We never see your payment details. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Google Play Games (optional, Android)</h2>
+<p>If you sign in to Google Play Games, the game uses it for achievements, leaderboards and a cloud save of your progress. This data is stored in your Google account by Google Play Games, not on our servers. Your Play Games name may appear on leaderboards. You can play without signing in.</p>
+
+<h2>Notifications (optional, Android)</h2>
+<p>If you turn them on in Options, the game schedules local notifications on your device (when a garden plot or barrel is ready, and a reminder one day after you leave). They are created on the device itself; no server is involved and nothing is sent.</p>
 
 <h2>Update check</h2>
-<p>When the game opens, it downloads a small public file (<code>version.json</code>) from GitHub Pages to see whether a newer version exists. No information about you or your game is sent. Like any web request, GitHub receives your IP address; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. The game does not connect to the internet for anything else.</p>
+<p>When the game opens, it downloads a small public file (<code>version.json</code>) from GitHub Pages to see whether a newer version exists. No information about you or your game is sent. Like any web request, GitHub receives your IP address; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
 
 <h2>Data stored on your device</h2>
-<p>Your game progress and your settings (volume, language, interface size) are saved only on your device. In the web version they are saved in your browser's local storage. Uninstalling the game or clearing your browser data deletes them.</p>
+<p>Your game progress and your settings (volume, language, interface size, your answer about statistics) are saved on your device. In the web version they are saved in your browser's local storage. Uninstalling the game or clearing your browser data deletes them.</p>
 <p>The optional "progress code" feature creates a text code with your save so you can copy it to another device yourself. The game never sends it anywhere.</p>
 
-<h2>Permissions</h2>
-<p>The Android version requests the <em>vibrate</em> permission (a short vibration when you level up; you can turn it off in Options) and <em>internet</em> access, used only for the update check above.</p>
+<h2>Android permissions</h2>
+<ul>
+  <li><em>Internet</em> and <em>network state</em>: update check, Google Play purchase, Play Games and, if you agree, usage statistics and ad measurement.</li>
+  <li><em>Vibrate</em>: a short vibration when you level up (can be turned off in Options).</li>
+  <li><em>Notifications</em>: only requested if you turn notifications on.</li>
+  <li><em>Billing</em>: Google Play purchase of the full game.</li>
+  <li><em>Advertising ID</em>, <em>install referrer</em> and Android <em>ad services</em> (attribution, ad ID, topics, custom audience): added by the Firebase and Meta SDKs and only used if you agree to usage statistics or ad measurement. The game does not show ads.</li>
+</ul>
 
 <h2>Children</h2>
-<p>The game is about brewing beer and is not directed at children under 13. It collects no data from anyone.</p>
+<p>The game is about brewing beer and is not directed at children.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published on this page with a new date.</p>
 
 <h2>Contact</h2>
 <p>Questions: open an issue at <a href="https://github.com/juniorerivaldo/growing-my-beer-site/issues">github.com/juniorerivaldo/growing-my-beer-site/issues</a>.</p>
+
+<hr>
+
+<h1 id="pt" lang="pt-BR">Growing My Beer — Política de Privacidade</h1>
+<div lang="pt-BR">
+<p class="muted">Última atualização: 19 de dezembro de 2026</p>
+
+<p>Growing My Beer ("o jogo") é um jogo idle que dá para jogar offline. Esta página explica quais dados o jogo usa, para onde vão e como você controla isso. Resumindo: <strong>seu progresso fica no seu aparelho, e estatísticas de uso e medição de anúncios só saem da versão Android se você disser sim.</strong></p>
+
+<h2>Estatísticas de uso (opcional, só Android)</h2>
+<p>A versão Android pode enviar estatísticas de uso ao <strong>Google Analytics para Firebase</strong>, um serviço do Google. Na primeira vez que você abre o jogo, ele pergunta. <strong>Nada é enviado antes do seu sim</strong>, e dá para desligar quando quiser em Opções → "Enviar estatísticas de uso".</p>
+<p>Se você concordar, é coletado:</p>
+<ul>
+  <li>Eventos do jogo: quando você termina o primeiro lote de cerveja (e quantos segundos tinha jogado), quando um ofício sobe de nível, quando chega ao limite da versão grátis, quando compra o jogo completo e quanto tempo ficou fora ao voltar.</li>
+  <li>Dados que o Firebase coleta sozinho: um ID da instalação do app, o ID de publicidade do Android, sessões e telas vistas, eventos de compra no app, modelo do aparelho, versão do sistema, idioma e localização aproximada (país/região) tirada de um endereço IP mascarado.</li>
+</ul>
+<p>Usamos isso só para entender como os jogadores avançam, por exemplo quanto tempo leva o primeiro lote e se as pessoas voltam, para equilibrar o jogo. Os dados <strong>não</strong> são ligados ao seu nome, e-mail ou save, <strong>não</strong> são usados para personalizar anúncios (os sinais de personalização estão desligados) e vão criptografados (TLS). O Google trata os dados conforme os <a href="https://firebase.google.com/terms/data-processing-terms">termos de tratamento de dados do Firebase</a> e a <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>, e os guarda pelo período de retenção configurado na nossa conta do Google Analytics (no máximo 14 meses).</p>
+<p>Desligar interrompe toda coleta futura. Como os dados não estão ligados à sua identidade, não conseguimos localizar e apagar o que já foi enviado; eles expiram no fim do período de retenção.</p>
+<p>As versões web, Windows e itch.io nunca enviam estatísticas.</p>
+
+<h2>Medição de anúncios com a Meta (opcional, só Android)</h2>
+<p>Anunciamos o jogo no Facebook e no Instagram. Para saber quais anúncios funcionam, a versão Android pode usar o <strong>SDK da Meta (Facebook)</strong>. Ele é perguntado junto com as estatísticas, como escolha separada ("Só as estatísticas do jogo" deixa desligado), e dá para desligar quando quiser em Opções → "Medir anúncios com a Meta (Facebook)". <strong>Antes do seu sim, o SDK não se conecta à Meta nem lê o ID de publicidade.</strong></p>
+<p>Se você concordar, a Meta recebe: que o jogo foi instalado e aberto, o ID de publicidade do Android, dados do aparelho e do app que o SDK envia junto desses eventos (como modelo do aparelho, versão do sistema e endereço IP) e alguns eventos do jogo: terminar o primeiro lote, subir de nível num ofício e comprar o jogo completo. A Meta trata esses dados conforme a <a href="https://www.facebook.com/privacy/policy/">Política de Privacidade da Meta</a>, para atribuir instalações aos anúncios e medir as campanhas. Não enviamos seu nome, e-mail, save nem o nome da cervejaria que você digitou.</p>
+<p>Você também pode redefinir ou apagar seu ID de publicidade nas configurações do Android (Configurações → Privacidade → Anúncios).</p>
+
+<h2>Compra pelo Google Play (Android)</h2>
+<p>O jogo completo é vendido pelo Google Play. O pagamento é feito inteiramente pelo Google; o jogo só recebe a confirmação de que a compra é válida. Nunca vemos seus dados de pagamento.</p>
+
+<h2>Google Play Games (opcional, Android)</h2>
+<p>Se você entrar no Google Play Games, o jogo usa conquistas, placares e um save do seu progresso na nuvem. Esses dados ficam na sua conta Google, pelo Google Play Games, e não em servidores nossos. Seu nome do Play Games pode aparecer nos placares. Dá para jogar sem entrar.</p>
+
+<h2>Notificações (opcional, Android)</h2>
+<p>Se você ligar em Opções, o jogo agenda notificações locais no seu aparelho (canteiro ou barril pronto, e um lembrete um dia depois que você sai). Elas são criadas no próprio aparelho; nenhum servidor participa e nada é enviado.</p>
+
+<h2>Verificação de atualização</h2>
+<p>Ao abrir, o jogo baixa um pequeno arquivo público (<code>version.json</code>) do GitHub Pages para ver se há versão nova. Nenhuma informação sua ou do seu jogo é enviada. Como em qualquer acesso à web, o GitHub recebe seu endereço IP.</p>
+
+<h2>Dados guardados no aparelho</h2>
+<p>Seu progresso e suas configurações (volume, idioma, tamanho da interface, sua resposta sobre estatísticas) ficam no seu aparelho. Na versão web, ficam no armazenamento local do navegador. Desinstalar o jogo ou limpar os dados do navegador apaga tudo.</p>
+<p>O "código de progresso", opcional, gera um texto com o seu save para você mesmo copiar para outro aparelho. O jogo nunca envia esse código.</p>
+
+<h2>Permissões no Android</h2>
+<ul>
+  <li><em>Internet</em> e <em>estado da rede</em>: verificação de atualização, compra pelo Google Play, Play Games e, se você concordar, estatísticas e medição de anúncios.</li>
+  <li><em>Vibrar</em>: uma vibração curta ao subir de nível (dá para desligar em Opções).</li>
+  <li><em>Notificações</em>: só pedida se você ligar as notificações.</li>
+  <li><em>Faturamento</em>: compra do jogo completo pelo Google Play.</li>
+  <li><em>ID de publicidade</em>, <em>referência de instalação</em> e <em>serviços de anúncios</em> do Android (atribuição, ID de anúncio, tópicos, público personalizado): adicionadas pelos SDKs do Firebase e da Meta e usadas só se você aceitar as estatísticas ou a medição de anúncios. O jogo não mostra anúncios.</li>
+</ul>
+
+<h2>Crianças</h2>
+<p>O jogo é sobre fazer cerveja e não é voltado a crianças.</p>
+
+<h2>Mudanças</h2>
+<p>Se esta política mudar, a nova versão será publicada nesta página com nova data.</p>
+
+<h2>Contato</h2>
+<p>Dúvidas: abra uma issue em <a href="https://github.com/juniorerivaldo/growing-my-beer-site/issues">github.com/juniorerivaldo/growing-my-beer-site/issues</a>.</p>
+</div>
 </body>
 </html>
